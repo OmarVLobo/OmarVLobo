@@ -60,7 +60,7 @@ Ingeniero de Sistemas e Informática con **más de 10 años de experiencia** en 
 
 </div>
 
-### <span style="color:#0F172A;">●</span> <span style="color:#2563EB;">PROYECTO BANDERA</span>
+### <span style="color:#0F172A;">●</span> <span style="color:#2563EB;">PROYECTOS BANDERA</span>
 
 <div style="border: 1px solid #CBD5E1; border-radius:8px; padding:14px; background:#FFFFFF;">
 
