@@ -19,6 +19,7 @@
   <img src="https://img.shields.io/badge/Docker-Ready-0F172A?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-Expert-475569?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Ingl%C3%A9s-B2-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/POWER%20BI-INTERMEDIO-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI Intermedio" />
 </p>
 
 </div>
@@ -53,7 +54,7 @@ Ingeniero de Sistemas e Informática con **más de 10 años de experiencia** en 
 **<span style="color:#0F172A;">Desarrollo:</span>** <span style="color:#475569;">Python (PyCharm 2025.2), Java (NetBeans 22), .NET (VS 2022), PowerBuilder 2022</span>
 **<span style="color:#0F172A;">Bases de Datos:</span>** <span style="color:#475569;">SQL Server 2022, MySQL Workbench, SQL (Simplilearn 2026)</span>
 **<span style="color:#0F172A;">DevOps:</span>** <span style="color:#475569;">Git (Simplilearn Feb 2026), Docker (IBM Mar 2026), GitHub</span>
-**<span style="color:#0F172A;">Análisis:</span>** <span style="color:#475569;">UML Avanzado, RUP, ICONIX, PMBOK, Office 365 Avanzado</span>
+**<span style="color:#0F172A;">Análisis:</span>** <span style="color:#475569;">UML Avanzado, RUP, ICONIX, PMBOK, Office 365 Avanzado, Power BI Intermedio</span>
 **<span style="color:#0F172A;">Ciberseguridad:</span>** <span style="color:#475569;">Cisco Intro to Cybersecurity (Ene 2026)</span>
 **<span style="color:#0F172A;">Idiomas:</span>** <span style="color:#2563EB;">English for IT 2 - Cisco (May 2026), English Fundamentals UPenn / Santander (Ene 2026)</span>
 
@@ -73,3 +74,8 @@ Ingeniero de Sistemas e Informática con **más de 10 años de experiencia** en 
 ```bash
 docker build -t microapp-log-vent .
 docker run -it --rm -v ${PWD}/Data:/app/Data microapp-log-vent
+```
+**[MicroApp Logística Ventas - Power BI + Excel](https://github.com/OmarVLobo/MicroAppLogisticaVentasPowerBi)**
+`Power BI | Excel | DAX | Logística y Ventas`
+
+- Dashboard interactivo para análisis de ventas, inventario y logística conectado a Excel.
