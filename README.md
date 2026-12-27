@@ -30,7 +30,7 @@
 
 <div style="background-color:#F8FAFC; border-left: 5px solid #2563EB; padding: 12px 16px; color:#334155;">
 
-Ingeniero de Sistemas e Informática con **más de 10 años de experiencia** en análisis, diseño, implementación y monitoreo de sistemas de información, gestión de bases de datos y soporte técnico especializado. Trayectoria en sector público y privado con proyectos de gran escala a nivel nacional (JNE, ONPE, INEI, MINEDU). Orientado a resultados, trabajo bajo presión y entornos multidisciplinarios. Bilingüe: **Español Nativo – Inglés B2**.
+<div align="justify">Especialista en Análisis de Datos con <strong>Power BI | Python | SQL</strong>. Ingeniero de Sistemas e Informática con <strong>más de 10 años de experiencia</strong> en análisis, diseño, implementación y monitoreo de sistemas de información, gestión de bases de datos y soporte técnico especializado. Trayectoria en sector público y privado con proyectos de gran escala a nivel nacional (JNE, ONPE, INEI, MINEDU). Experiencia en el desarrollo de aplicaciones orientadas a soluciones efectivas para la optimización de procesos y la toma de decisiones, incluyendo MicroApp de Logística y Ventas en Python y Dashboard Interactivo en Power BI con Power Query (ETL), Modelado de Datos, medidas DAX y KPIs de ventas, inventario y logística. Orientado a resultados, trabajo bajo presión y entornos multidisciplinarios. Bilingüe: <strong>Español Nativo - Inglés B2</strong>.</div>
 
 </div>
 
