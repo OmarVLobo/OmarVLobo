@@ -52,11 +52,16 @@
 <div style="display:flex; gap:10px; flex-wrap:wrap;">
 
 **<span style="color:#0F172A;">Desarrollo:</span>** <span style="color:#475569;">Python (PyCharm 2025.2), Java (NetBeans 22), .NET (VS 2022), PowerBuilder 2022</span>
+
 **<span style="color:#0F172A;">Bases de Datos:</span>** <span style="color:#475569;">SQL Server 2022, MySQL Workbench, SQL (Simplilearn 2026)</span>
-**<span style="color:#0F172A;">DevOps:</span>** <span style="color:#475569;">Git (Simplilearn Feb 2026), Docker (IBM Mar 2026), GitHub</span>
-**<span style="color:#0F172A;">Análisis:</span>** <span style="color:#475569;">UML Avanzado, RUP, ICONIX, PMBOK, Office 365 Avanzado, Power BI Intermedio</span>
-**<span style="color:#0F172A;">Ciberseguridad:</span>** <span style="color:#475569;">Cisco Intro to Cybersecurity (Ene 2026)</span>
-**<span style="color:#0F172A;">Idiomas:</span>** <span style="color:#2563EB;">English for IT 2 - Cisco (May 2026), English Fundamentals UPenn / Santander (Ene 2026)</span>
+
+**<span style="color:#0F172A;">DevOps:</span>** <span style="color:#475569;">Git y GitHub (Simplilearn Feb 2026), Docker (IBM Mar 2026)</span>
+
+**<span style="color:#0F172A;">Análisis:</span>** <span style="color:#475569;">Power BI Intermedio (Dic 2026) - Power Query / ETL, Modelado de Datos, DAX, KPIs, UML Avanzado, RUP, ICONIX, PMBOK, Office 365 Avanzado</span>
+
+**<span style="color:#0F172A;">Ciberseguridad:</span>** <span style="color:#475569;">Intro to Cybersecurity - Cisco (Ene 2026)</span>
+
+**<span style="color:#0F172A;">Idiomas:</span>** <span style="color:#2563EB;">English for IT 2 - Cisco (May 2026), English Fundamentals UPenn / Santander (Ene 2026)</span></span>
 
 </div>
 
