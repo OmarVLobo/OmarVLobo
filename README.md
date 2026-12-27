@@ -51,7 +51,7 @@
 
 <div style="display:flex; gap:10px; flex-wrap:wrap;">
 
-**<span style="color:#0F172A;">Desarrollo:</span>** <span style="color:#475569;">Python (PyCharm 2025.2), Java (NetBeans 22), .NET (VS 2022), PowerBuilder 2022</span>
+**<span style="color:#0F172A;">Desarrollo:</span>** <span style="color:#475569;">Python (Sep 2026, PyCharm 2025.2), Java (NetBeans 22), .NET (VS 2022), PowerBuilder 2022</span>
 
 **<span style="color:#0F172A;">Bases de Datos:</span>** <span style="color:#475569;">SQL Server 2022, MySQL Workbench, SQL (Simplilearn 2026)</span>
 
